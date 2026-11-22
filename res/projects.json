@@ -5,7 +5,7 @@
       "title": "resona",
       "description": "Offline voice agent (turn detection, ASR, LLM, voice-cloned TTS) running end-to-end on a 4 GB GPU. LoRA-fine-tuned NeuTTS Air for Hinglish on 67.7 h of speech; halved English WER and lifted MOS 2.80 → 3.25. Cut training memory with target-only loss; fixed a GGUF export bug that silently dropped speech tokens.",
       "technologies": ["PyTorch", "LoRA", "llama.cpp", "Whisper"],
-      "codeUrl": "",
+      "codeUrl": "https://github.com/prtmxio/resona-base",
       "videoUrl": ""
     },
     {
@@ -13,7 +13,7 @@
       "title": "Warden",
       "description": "Team FYP: inspection robot that patrols, detects faults via ArUco, and repairs only on operator approval. Overhead-camera visual servoing fused with 20 Hz odometry for latency compensation. Encoder closed-loop ESP32-S3 firmware docking to within 0.8° and 1.8 cm.",
       "technologies": ["ROS 2", "OpenCV", "ESP-IDF"],
-      "codeUrl": "",
+      "codeUrl": "https://github.com/prtmxio/warden",,
       "videoUrl": ""
     },
     {
